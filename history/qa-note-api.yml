@@ -1,7 +1,7 @@
 url: https://qanote.app/api/health
-status: up
-code: 200
-responseTime: 358
-lastUpdated: 2026-12-07T04:06:51.756Z
+status: down
+code: 503
+responseTime: 327
+lastUpdated: 2026-12-08T08:04:13.466Z
 startTime: 2026-07-24T02:31:29.227Z
 generator: Upptime <https://github.com/upptime/upptime>
